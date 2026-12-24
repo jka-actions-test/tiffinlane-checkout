@@ -1,2 +1,2 @@
 # tiffinlane-checkout
-ms-network-security-lab · ms-security-lab-t208 (safe to delete)
+Lab repo for T2·08 (ms-network-security-lab). Fictional company, safe to delete.
